@@ -2,6 +2,7 @@
 src = "src"
 out = "out"
 dot_env = ".env"
+dependencies = ["snekmate"]
 
 [networks.pyevm]
 is_zksync = false
@@ -11,6 +12,15 @@ url = "http://127.0.0.1:8545"
 prompt_live = false
 save_to_db = false
 chain_id = 31337
+default_account_name = "anvil1"
+
+[networks.anvil-zksync]
+url = "http://0.0.0.0:8011"
+is_zksync = true 
+prompt_live = false
+save_to_db = false
+chain_id = 260 
+default_account_name = "zk-rich1"
 
 [networks.sepolia]
 url = "https://ethereum-sepolia-rpc.publicnode.com"
